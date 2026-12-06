@@ -5,7 +5,7 @@ import aiohttp
 
 from dotenv import load_dotenv
 from vkbottle import Bot, AiohttpClient
-from handlers import start, atach, action, games, state
+from handlers import start, atach, action, games, state, menu
 
 
 load_dotenv()
@@ -30,7 +30,8 @@ async def main():
     # await start.start_func(bot)
     # await games.game_func(bot)
     # action.action_func(bot)
-    state.start_func(bot)
+    # state.start_func(bot)
+    await menu.start_func(bot)
 
     await bot.run_polling()
 
